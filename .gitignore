@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+
+# Secrets
+.env
+
+# Data (reproducible via pipeline)
+data/raw/*.parquet
+data/processed/*.parquet
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Internal tooling
+.claude/
+.agents/
+.pi/
+skills-lock.json
+
+# Auto-generated stubs
+src/nsn_trading/
+
+# Trained models (reproducible via pipeline)
+data/processed/model.txt
